@@ -1,0 +1,9 @@
+Sabendo-se as seguintes estruturas typedef struct data{int mes, ano;} TD; e 
+typedef struct prod{int cod; float peso, preco; TD *valid;} TPROD;, escreva a 
+ordenação de N produtos na prateleira - void ordena1 (TPROD **prat, int N); - de acordo 
+com os seguintes critérios:
+
+1. em ordem crescente de código;
+2. se dois produtos possuem o mesmo código, o critério de desempate é a data de validade,
+isto é, o produto que possui a data de validade mais próxima aparecerá primeiro na prateleira; e
+3. se os empates persistirem, o critério de desempate é o preço, em ordem decrescente.

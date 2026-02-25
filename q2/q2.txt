@@ -1,0 +1,13 @@
+Escreva o pseudo-código de um algoritmo que leia N números do usuário (1 < N < 1000), 
+onde cada número é um inteiro X tal que 1 <= X <= 10^6, e determine quantas vezes cada 
+número distinto aparece na entrada de dados (apenas para os que aparecem pelo menos uma vez), 
+ou seja, deve-se escrever cada um dos valores distintos que aparecem na entrada, por ordem crescente
+ de valor, junto com sua quantidade de aparições correspondente.
+
+OBS: É PROIBIDO o uso de vetores de tamanho maior do que N.
+
+Exemplo: N="7" e números lidos "5,3,5,375,4,3,3".
+         Resposta: "3 aparecece 3 vez(es).
+   4 aparecece 1 vez(es).
+   5 aparecece 2 vez(es).
+   375 aparecece 1 vez(es)."
